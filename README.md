@@ -1,6 +1,6 @@
 # Claude skills catalog
 
-Every skill we used with Claude Code while building a streetwear brand, a video studio and a few side projects, in one place. **127 skills are in this repo**, each with its original licence. The rest are listed with a link to where they live.
+Every skill we used with Claude Code while building a streetwear brand, a video studio and a few side projects, in one place. **128 skills are in this repo**, each with its original licence. The rest are listed with a link to where they live.
 
 A skill is a folder with a `SKILL.md` file. Claude reads it when a task matches the description, then follows the instructions inside.
 
@@ -66,6 +66,7 @@ Art direction, type, colour, critique and web UI. The ones we reach for on every
 | [performance-craft](skills/performance-craft) | Design that holds its frame rate — because janky motion is failed design, not a separate engineering concern. | 11 | [Atelier (jangles-byte)](https://github.com/jangles-byte/atelier), MIT |
 | [anatomy](skills/anatomy) | Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of… | 11 | [wheresryan22](https://github.com/wheresryan22/anatomy), MIT |
 | [ui-sound-design](skills/ui-sound-design) | Programmatic UI sound design using Web Audio API and Tone.js. | 4 | dannyjpwilliams, MIT |
+| [style-atlas](skills/style-atlas) | Real-world art, drawing, print, design and lettering styles for inspiration beyond our own taste. | · | ours |
 | [generative-motion](skills/generative-motion) | Make beautiful algorithmic animation — flow fields, particle systems with trails, strange attractors, slime-mold and boid simulations, reaction-diffusion, domain-warped… | · | [Atelier (jangles-byte)](https://github.com/jangles-byte/atelier), MIT |
 | [logo-design](skills/logo-design) | Professional logo and brand-mark design, from brief to production files. | · | kaankiziltug, MIT |
 | [algorithmic-art](skills/algorithmic-art) | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. | · | [Anthropic example skills](https://github.com/anthropics/skills), Apache-2.0 |

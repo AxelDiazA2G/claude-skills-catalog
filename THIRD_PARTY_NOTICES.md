@@ -31,4 +31,6 @@ This repository redistributes the skills below under their original licences. So
 | [wheresryan22](https://github.com/wheresryan22/anatomy) | MIT | anatomy | [licenses/wheresryan22_anatomy.txt](licenses/wheresryan22_anatomy.txt) |
 | [wshobson/agents](https://github.com/wshobson/agents) | MIT | data-storytelling | [licenses/wshobson_agents.txt](licenses/wshobson_agents.txt) |
 
+`style-atlas` is ours, but its data file bundles open sources under their own terms: Getty AAT (ODC-By 1.0), Neons Style Explorer (MIT), Wikidata (CC0), Aesthetics Wiki text (CC BY-SA 4.0), Agent Field Trip and MK-Styles (CC0). See [skills/style-atlas/SOURCES.md](skills/style-atlas/SOURCES.md) and its licenses/ folder.
+
 VoiceStudio is AGPL-3.0: if you change those two skills and share them, share your changes under the same licence.

@@ -1,6 +1,17 @@
 {
  "skills": [
   {
+   "name": "style-atlas",
+   "area": "Design and front end",
+   "description": "Real-world art, drawing, print, design and lettering styles for inspiration beyond our own taste.",
+   "loads": 0,
+   "sessions": 0,
+   "source": "Ours (written in our sessions)",
+   "source_url": "",
+   "licence": "ours",
+   "path": "skills/style-atlas"
+  },
+  {
    "name": "critique",
    "area": "Design and front end",
    "description": "A structured design-critique protocol that turns \"looks off\" into ranked, concrete changes with exact values (px, ms, curves, colors) \u2014 never vibes.",
