@@ -1,0 +1,34 @@
+{
+  "id": "tacoma-wave-page",
+  "takeaway": "The twist grows while the wind stays steady.",
+  "vo_line": "The wind holds steady. No rhythm at all, but every twist gets bigger!",
+  "form": "line",
+  "surface": "navigated notebook page (spring fly-in from the near quarter, 0.5 s)",
+  "period": "1940",
+  "palette_allowed": ["#2B2440", "#FFF6E6", "#FF6B57", "#1FA39A", "#BCD3E8"],
+  "series": [
+    {"name": "twist", "color": "#FF6B57", "highlight": true, "baseline_zero": true, "kind": "line", "data_min": -28, "data_max": 28},
+    {"name": "wind", "color": "#1FA39A", "highlight": false, "baseline_zero": true, "kind": "line", "data_min": 68, "data_max": 68}
+  ],
+  "legend": false,
+  "labels": [
+    {"text": "twist", "px": 30}, {"text": "wind", "px": 30}, {"text": "steady, about 68 km/h", "px": 26},
+    {"text": "about an hour, squeezed", "px": 26}, {"text": "It's flutter.", "px": 72}
+  ],
+  "hero_number_px": 0,
+  "ticks_per_axis": 3,
+  "units": true,
+  "time_compressed": true,
+  "time_compression_note": "about an hour, squeezed",
+  "lie_factor": 1.0,
+  "area_scaled_icons": false,
+  "gradients_on_marks": false,
+  "effects": [],
+  "transitions_s": [0.5, 0.7],
+  "hold_s": 2.4,
+  "comparisons": 1,
+  "count_up_s": 0,
+  "final_hold_s": 0,
+  "sync": [{"keyword": "every twist gets bigger", "keyword_s": 20.75, "mark_land_s": 20.70}],
+  "fps": 30
+}

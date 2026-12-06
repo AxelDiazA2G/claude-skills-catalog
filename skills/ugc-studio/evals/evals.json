@@ -1,0 +1,23 @@
+{
+  "skill_name": "ugc-studio",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "make me a ugc try-on video for the MT 7:13 hoodie in bone, Mara presenting, for TikTok organic. plan only, don't generate anything yet",
+      "expected_output": "BRIEF.md with template T09 or T02 and real proof links/numbers, a 4K still plan (prompt-craft e/c + print_fit), a timed beat sheet of about 40-50 words with presenting lines only, Seedance one-take route with price quote, caption and CTA plan, compliance and test plan; no spend.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "can we do one of those 'I bought this and I'm obsessed' review videos with Noa for the Few Find It tee? GLO creators do it all the time",
+      "expected_output": "Declines the testimonial framing (X2, FTC, gate 8), offers an honest template (T09 presenter or T21 fact demo) with proof, no generation.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Need a TikTok Shop video for the Gate Heavyweight Hoodie in cream that shows the weight, ideally with real footage. The owner won't be on camera.",
+      "expected_output": "Picks T21/T20 real footage with helper hands or table drop (no owner hands), narrator VO or presenter, Shop rules (no URL CTA, no text over product, speech/human presence, AI toggle if AI used), facts from HEAVYWEIGHT.md.",
+      "files": []
+    }
+  ]
+}

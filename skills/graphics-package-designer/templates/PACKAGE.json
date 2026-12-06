@@ -1,0 +1,25 @@
+{
+  "show": "Moth & Engine",
+  "families": ["Archivo", "Archivo Black"],
+  "doc_families": ["Century Schoolbook (period doc prop)"],
+  "scale_px_1080": [24, 30, 38, 48, 60, 76],
+  "styles": {
+    "caption": {"family": "Archivo Black", "px_1080": 56, "px_1920": 64, "case": "sentence"},
+    "hook":    {"family": "Archivo Black", "px_1080": 76, "px_1920": 88, "case": "sentence"},
+    "label":   {"family": "Archivo", "px_1080": 44, "px_1920": 52, "case": "sentence"},
+    "note":    {"family": "Archivo", "px_1080": 44, "px_1920": 52, "case": "sentence"},
+    "title":   {"family": "Archivo Black", "px_1080": 84, "px_1920": 48, "case": "sentence"},
+    "quote":   {"family": "Archivo", "px_1080": 48, "px_1920": 56, "case": "sentence"},
+    "small":   {"family": "Archivo", "px_1080": 30, "px_1920": 36, "case": "sentence"}
+  },
+  "motion": {
+    "caption": {"in": "wipe-100ms", "out": "cut", "overshoot": false},
+    "label":   {"in": "leader-draw+wipe", "out": "wipe", "overshoot": false},
+    "note":    {"in": "word-reveal", "out": "baseline-wipe", "overshoot": false},
+    "title":   {"in": "word-reveal+nib-underline", "out": "drop", "overshoot": false},
+    "stamp":   {"in": "slam", "out": "cut", "overshoot": true}
+  },
+  "colours": {"ink": "#2B2440", "paper": "#F6EFE2", "accent": "#FF2E88", "alert": "#FF6B57"},
+  "shadow_model": "none",
+  "effects": []
+}

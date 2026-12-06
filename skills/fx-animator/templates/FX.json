@@ -1,0 +1,22 @@
+{
+  "id": "carabobo-cannon-shot",
+  "purpose": "A cannon fires; gunsmoke hangs over the line while the narration names the cost.",
+  "fps": 24,
+  "step": 2,
+  "palette_tones": ["#E8DFCF", "#B9AE9C", "#7E7568"],
+  "light_dir_deg": 135,
+  "wind_dir_deg": 10,
+  "character_stroke_px": 3.4,
+  "fx_stroke_px": 3.0,
+  "character_tones": 3,
+  "components": [
+    {"type": "muzzle flash", "life_f": 3, "peak_f": 1, "flash_event": true, "scene_dL": 7, "glow_area_frac": 0.12},
+    {"type": "gunsmoke", "life_f": 34, "peak_f": 10, "dissipate": ["subdivide", "shrink"], "opacity_first_half_min": 0.9,
+     "size_cv": 0.42, "lobe_spacing_cv": 0.31, "identical_alive_max": 1, "shadow_offset_deg": 315, "drift_dir_deg": 14, "mirror_iou": 0.62},
+    {"type": "spark", "life_f": 8, "peak_f": 3, "size_cv": 0.5, "identical_alive_max": 2}
+  ],
+  "flashes_per_second_max": 1,
+  "deterministic_checked": true,
+  "loop": false,
+  "ends_at_zero_area": true
+}

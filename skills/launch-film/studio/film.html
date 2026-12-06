@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Studio test</title>
+<!-- Starter film: the studio's 2-second test. A black circle grows into a pill on a spring and a label rises inside it.
+     Copy this file, keep the contract at the bottom (FILM, seek, READY), and build the real film on the same pattern. -->
+<style>
+/* Load fonts from local files (fonts/fonts.css) for a deterministic render; a system font is fine for this test. */
+:root{--canvas:#F5F5F2;--ink:#0E0E10;--accent:#2563EB}
+html,body{margin:0;background:#111}
+#film{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--canvas);font-family:Inter,"SF Pro Display",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#world{position:absolute;left:0;top:0;transform-origin:0 0}
+#pill{position:absolute;background:var(--ink);overflow:hidden}
+.mw{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .16em;margin:0 -.06em -.16em}
+.wi{display:inline-block}
+#lab{position:absolute;left:0;right:0;top:50%;margin-top:-30px;text-align:center;color:#fff;font-weight:600;font-size:48px;line-height:60px;white-space:nowrap}
+</style></head>
+<body><div id="film"><div id="world"><div id="pill"><div id="lab"><span class="mw"><span class="wi" id="labw">Hello, launch</span></span></div></div></div></div>
+<script src="lib/motion.js"></script>
+<script>
+const { clamp, lerp, E, seg, spring, S, keys, camera, camCSS } = M;
+const $ = (id) => document.getElementById(id);
+const W = 1920, H = 1080;
+const SPB = 0.5, B = (n) => n * SPB, DUR = B(4);          // 120 BPM; replace with scripts/beats.py numbers
+const sp = (t, t0, s = S.card) => spring(t - t0, ...s);
+const CAM = [[0, 1.12, 960, 540], [DUR, 1.0, 960, 540, E.inOutSine]];  // one slow pull-back
+
+function seek(t) {                                           // every style is a pure function of t
+  $('world').style.transform = camCSS(camera(t, CAM), W, H);
+  const g = sp(t, B(0.5), S.pop), k = sp(t, B(1.5), S.card);  // circle pops in, then stretches into a pill
+  const h = 140 * g, w = lerp(140, 620, k) * g;
+  const p = $('pill').style;
+  p.width = w + 'px'; p.height = h + 'px'; p.borderRadius = h / 2 + 'px';
+  p.left = 960 - w / 2 + 'px'; p.top = 540 - h / 2 + 'px';
+  const r = 1 - sp(t, B(1.9), S.type);                      // the label rises out of its mask line
+  $('labw').style.transform = `translateY(${r * 112}%)`;
+  $('labw').style.visibility = t < B(1.9) ? 'hidden' : 'visible';
+}
+
+window.FILM = {
+  W, H, DUR, FPS: 60, spb: SPB, t0: 0,
+  keys: [{ t: 0.01, label: 'first' }, { t: B(1), label: 'circle' }, { t: B(1.8), label: 'pill' }, { t: DUR - 0.01, label: 'last' }],
+  audio: () => ({ music: null, sfx_dir: 'audio/sfx', cues: [] }),   // e.g. { t: B(0.5), sfx: 'pop', gain_db: -6 }
+};
+window.seek = seek;
+window.READY = (async () => { await document.fonts.ready; seek(0); })();
+if (!navigator.webdriver) window.READY.then(() => { const t0 = performance.now(); const f = () => { seek(((performance.now() - t0) / 1000) % DUR); requestAnimationFrame(f); }; f(); });
+</script></body></html>

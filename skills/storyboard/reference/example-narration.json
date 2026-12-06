@@ -1,0 +1,198 @@
+{
+ "title": "Cut A: the technical demo",
+ "voices": {
+  "host": "flux-alexis-en",
+  "sam": "flux-alexis-en",
+  "agent": "flux-kit-en"
+ },
+ "default_voice": "host",
+ "beats": [
+  {
+   "panel": "A1",
+   "lines": [
+    [
+     "sam",
+     "How many bundles of shingles are on site?"
+    ]
+   ],
+   "hold": 0.6
+  },
+  {
+   "panel": "A2",
+   "lines": [
+    [
+     "agent",
+     "Nine bundles on site. Twelve more come Tuesday morning, between eight and twelve."
+    ]
+   ],
+   "hold": 1.2
+  },
+  {
+   "panel": "A3",
+   "lines": [
+    [
+     "host",
+     "That's a stock FRS walkie talkie. Seventeen dollars. It just asked a language model a question and got an answer back over the air."
+    ]
+   ]
+  },
+  {
+   "panel": "A4",
+   "lines": [
+    [
+     "host",
+     "Here's the whole chain. The handheld talks to a second radio on my desk. That radio is cabled into a little USB interface. A Python script reads the audio, sends it to Deepgram's Voice Agent API over one websocket, and whatever comes back gets keyed out over the air."
+    ],
+    [
+     "host",
+     "Deepgram does the speech to text, runs the model, and does the text to speech. One socket, one bill. My side is one file."
+    ]
+   ]
+  },
+  {
+   "panel": "A5",
+   "lines": [
+    [
+     "host",
+     "Two TIDRADIO TD-V2s. One stays in my hand and is never touched by software. The other is the base. It never gets keyed by a human."
+    ],
+    [
+     "host",
+     "This is the interface. It's called an AIOC, all in one cable. An STM32 living inside a Kenwood two-pin plug. To the computer it's a USB sound card and a serial port. To the radio it's a mic, a speaker, and a push to talk line."
+    ],
+    [
+     "host",
+     "One USB-C cable. It has to carry data. The first one I grabbed was charge only, and nothing showed up on the bus until I swapped it."
+    ],
+    [
+     "host",
+     "Nothing gets soldered and the radio's case never comes off. That matters, because this radio is FCC certified for FRS and opening it up voids that. Everything we need is on the jack."
+    ]
+   ]
+  },
+  {
+   "panel": "A6",
+   "lines": [
+    [
+     "host",
+     "The bridge does four things. It watches the receive audio and opens a gate when the level says someone is talking. It streams that audio up the socket. When agent audio comes back, it keys the base radio and plays it. And when it's idle, which is most of the time, it sends a keepalive every eight seconds so the socket stays open."
+    ],
+    [
+     "host",
+     "Audio is sixteen bit linear at eight kilohertz, both directions. A radio channel is band limited to about three kilohertz, so sixteen k buys nothing and doubles the upload."
+    ]
+   ]
+  },
+  {
+   "panel": "A7",
+   "lines": [
+    [
+     "host",
+     "This page mirrors the bridge. Every frame on the socket, every gate open, every key and unkey. When something goes wrong over the air, this is where you find out whether the radio was deaf or the agent was slow."
+    ]
+   ]
+  },
+  {
+   "panel": "A8",
+   "lines": [
+    [
+     "sam",
+     "How deep is the Mariana Trench?"
+    ],
+    [
+     "agent",
+     "About eleven thousand meters. Its deepest point is the Challenger Deep."
+    ],
+    [
+     "host",
+     "Listen to that number. Eleven thousand meters, not one one zero zero zero. Now the other way."
+    ],
+    [
+     "sam",
+     "Read back call sign K7ABC."
+    ],
+    [
+     "agent",
+     "Kay seven alpha bravo charlie."
+    ],
+    [
+     "host",
+     "Identifiers digit by digit, magnitudes as words. That's a prompt rule, and it took a few wrong versions to get there. The first attempt at a digit rule gave me three five thousand meters for an ocean depth."
+    ]
+   ]
+  },
+  {
+   "panel": "A9",
+   "lines": [
+    [
+     "host",
+     "Now something it can't know."
+    ],
+    [
+     "sam",
+     "What's short on the current delivery?"
+    ],
+    [
+     "agent",
+     "Ridge cap is four feet short and drip edge is twenty eight feet short. Both are on Tuesday's truck."
+    ],
+    [
+     "host",
+     "That came from a markdown file on my laptop. The agent has one tool over a directory of notes. It reads the two or three sections that match and answers from them. The facts never ride in the prompt."
+    ],
+    [
+     "host",
+     "One line per turn. How long they talked, how long the agent took to start, how long it was on the air, how long the transmitter was keyed. Without the split, a slow agent and a deaf radio look identical."
+    ]
+   ]
+  },
+  {
+   "panel": "A10",
+   "lines": [
+    [
+     "host",
+     "Three things in here that look like bugs and aren't."
+    ],
+    [
+     "host",
+     "One. The API sends an event when it has finished sending audio. The audio is still playing when it fires. Nearly a second of it is still in the sound card buffer. Unkey on that event and you clip the end of every reply. I measured it: the event fired with 957 milliseconds of a 2400 millisecond greeting still unplayed. The bridge waits for the buffer to drain, then adds a tail."
+    ],
+    [
+     "host",
+     "Two. While the base radio is transmitting, its receiver is deaf, and anything that leaks through is the agent's own voice. Send that up the socket and the agent hears itself, decides it has been interrupted, and cancels its own reply. The gate stays shut during transmit. And you don't send silence instead. You send nothing, plus the keepalive."
+    ],
+    [
+     "host",
+     "Three. A stuck transmitter jams a shared channel for everyone in range. There's a hard cap on how long the base can stay keyed, and it doesn't come out. I learned why the hard way, and that's a different video."
+    ]
+   ]
+  },
+  {
+   "panel": "A11",
+   "lines": [
+    [
+     "host",
+     "Before the radio existed, I built this. It takes a phrase, renders it with Flux text to speech, band limits it, clips it, adds noise, and sends it to Flux speech to text at eight kilohertz. Then it scores the transcript."
+    ],
+    [
+     "host",
+     "A strong signal costs under two percent word error. A fringe signal under five. It falls apart at the edge of range, which is also where a human stops understanding you. No noise suppression anywhere in the chain. Flux is trained on audio like this."
+    ]
+   ]
+  },
+  {
+   "panel": "A12",
+   "lines": [
+    [
+     "host",
+     "So that's a walkie talkie on a voice agent. One Python file, one thirty dollar cable, one API. The repo has the bridge, the test harness that runs with no radio and no network, the simulator, and the docs, including the pinout and the FCC notes."
+    ],
+    [
+     "host",
+     "If you build one, tell me what your first failure was. Mine was the USB cable."
+    ]
+   ],
+   "hold": 2.0
+  }
+ ]
+}

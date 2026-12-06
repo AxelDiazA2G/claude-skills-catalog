@@ -1,0 +1,12 @@
+{
+  "name": "launch-film-studio",
+  "private": true,
+  "description": "Motion design studio in code: film.html with seek(t), Playwright screenshots, ffmpeg encode",
+  "type": "module",
+  "scripts": {
+    "stills": "./make.sh stills",
+    "preview": "./make.sh preview",
+    "final": "./make.sh final"
+  },
+  "dependencies": { "ffmpeg-static": "^5.3.0", "playwright-core": "^1.63.0" }
+}
