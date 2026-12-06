@@ -6,7 +6,7 @@ This repository redistributes the skills below under their original licences. So
 |---|---|---|---|
 | [199-biotechnologies](https://github.com/199-biotechnologies/motion-dev-animations-skill) | MIT | motion-dev-animations | [licenses/199-biotechnologies_motion-dev-animations-skill.txt](licenses/199-biotechnologies_motion-dev-animations-skill.txt) |
 | [Anthropic example skills](https://github.com/anthropics/skills) | Apache-2.0 | algorithmic-art, canvas-design | in the skill folder |
-| [Anthropic, frontend-design plugin](https://github.com/anthropics/claude-code/tree/main/plugins/frontend-design) | Apache-2.0 | frontend-design | declared in SKILL.md |
+| [Anthropic, frontend-design plugin](https://github.com/anthropics/claude-code/tree/main/plugins/frontend-design) | Apache-2.0 | frontend-design | in the skill folder |
 | [Atelier (jangles-byte)](https://github.com/jangles-byte/atelier) | MIT | color, critique, design-direction, generative-motion, motion, performance-craft, typography-and-layout | [licenses/jangles-byte_atelier.txt](licenses/jangles-byte_atelier.txt) |
 | [CloudAI-X](https://github.com/CloudAI-X/threejs-skills) | MIT | threejs-animation, threejs-fundamentals, threejs-geometry, threejs-interaction, threejs-lighting, threejs-loaders, threejs-materials, threejs-postprocessing, threejs-shaders, threejs-textures | [licenses/CloudAI-X_threejs-skills.txt](licenses/CloudAI-X_threejs-skills.txt) |
 | [DirectorSKILL](https://github.com/wuwangzhang1216/DirectorSKILL) | MIT | cinematic-director | [licenses/wuwangzhang1216_DirectorSKILL.txt](licenses/wuwangzhang1216_DirectorSKILL.txt) |

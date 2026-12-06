@@ -210,6 +210,17 @@
    "path": "skills/figma"
   },
   {
+   "name": "refero-design-direction",
+   "area": "Design and front end",
+   "description": "Select and adapt live Refero Styles references (styles.refero.design, 2,000+ design systems taken from real product websites, each as a DESIGN.md) into a\u2026",
+   "loads": 0,
+   "sessions": 0,
+   "source": "Ours (written in our sessions)",
+   "source_url": "",
+   "licence": "ours",
+   "path": "skills/refero-design-direction"
+  },
+  {
    "name": "cinematic-camera",
    "area": "Film craft and directing",
    "description": "Make code-rendered video look shot on a real camera rather than animated.",

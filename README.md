@@ -1,6 +1,6 @@
 # Claude skills catalog
 
-Every skill we used with Claude Code while building a streetwear brand, a video studio and a few side projects, in one place. **126 skills are in this repo**, each with its original licence. The rest are listed with a link to where they live.
+Every skill we used with Claude Code while building a streetwear brand, a video studio and a few side projects, in one place. **127 skills are in this repo**, each with its original licence. The rest are listed with a link to where they live.
 
 A skill is a folder with a `SKILL.md` file. Claude reads it when a task matches the description, then follows the instructions inside.
 
@@ -72,6 +72,7 @@ Art direction, type, colour, critique and web UI. The ones we reach for on every
 | [canvas-design](skills/canvas-design) | Create beautiful visual art in .png and .pdf documents using design philosophy. | · | [Anthropic example skills](https://github.com/anthropics/skills), Apache-2.0 |
 | [motion-dev-animations](skills/motion-dev-animations) | Creates 120fps GPU-accelerated animations with Motion.dev (Framer Motion successor) for React, Next.js, Svelte, and Astro projects. | · | [199-biotechnologies](https://github.com/199-biotechnologies/motion-dev-animations-skill), MIT |
 | [figma](skills/figma) | Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders… | · | [HyperFrames (HeyGen)](https://github.com/heygen-com/hyperframes), Apache-2.0 |
+| [refero-design-direction](skills/refero-design-direction) | Select and adapt live Refero Styles references (styles.refero.design, 2,000+ design systems taken from real product websites, each as a DESIGN.md) into a… | · | ours |
 
 ### Film craft and directing
 
